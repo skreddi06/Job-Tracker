@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+google-auth-oauthlib
+google-api-python-client
+streamlit
+pydantic
+google-generativeai
+twilio
